@@ -1,0 +1,284 @@
+{
+  "restaurant_name": "The Golden Spoon Restaurant",
+  "start_time": "2025-12-12T09:41:11.648958",
+  "menu_intro": {
+    "text": "Welcome to The Golden Spoon! Get ready to explore a menu brimming with flavorful dishes crafted with passion and the freshest ingredients.",
+    "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/00_menu_intro.mp3"
+  },
+  "menu_outro": null,
+  "categories": [
+    {
+      "name": "Appetizers",
+      "intro": {
+        "text": "Let's kick things off with some tempting appetizers, perfect for sharing or enjoying all to yourself!",
+        "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/00_appetizers_intro.mp3"
+      },
+      "items": [
+        {
+          "id": "app001",
+          "name": "Crispy Calamari",
+          "speech_text": "Crispy Calamari. Tender squid rings lightly breaded and fried to golden perfection, served with zesty marinara sauce and lemon wedges Priced at 12.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/appetizers_crispy_calamari.mp3",
+          "status": "success"
+        },
+        {
+          "id": "app002",
+          "name": "Buffalo Chicken Wings",
+          "speech_text": "Buffalo Chicken Wings. Ten jumbo wings tossed in our signature buffalo sauce, served with celery sticks and blue cheese dressing Priced at 14.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/appetizers_buffalo_chicken_wings.mp3",
+          "status": "success"
+        },
+        {
+          "id": "app003",
+          "name": "Spinach and Artichoke Dip",
+          "speech_text": "Spinach and Artichoke Dip. Creamy blend of spinach, artichoke hearts, and melted cheese, served hot with crispy tortilla chips Priced at 10.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/appetizers_spinach_and_artichoke_dip.mp3",
+          "status": "success"
+        },
+        {
+          "id": "app004",
+          "name": "Bruschetta Trio",
+          "speech_text": "Bruschetta Trio. Three varieties of toasted Italian bread topped with fresh tomatoes, basil, mozzarella, and olive tapenade Priced at 11.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/appetizers_bruschetta_trio.mp3",
+          "status": "success"
+        }
+      ],
+      "items_processed": 4,
+      "items_failed": 0
+    },
+    {
+      "name": "Salads",
+      "intro": {
+        "text": "Dive into our vibrant salads, bursting with fresh flavors and crisp textures that celebrate the season's best.",
+        "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/00_salads_intro.mp3"
+      },
+      "items": [
+        {
+          "id": "sal001",
+          "name": "Caesar Salad",
+          "speech_text": "Caesar Salad. Crisp romaine lettuce tossed with classic Caesar dressing, parmesan cheese, and house-made croutons Priced at 9.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/salads_caesar_salad.mp3",
+          "status": "success"
+        },
+        {
+          "id": "sal002",
+          "name": "Greek Salad",
+          "speech_text": "Greek Salad. Fresh mixed greens, cucumbers, tomatoes, red onions, Kalamata olives, and feta cheese with Greek vinaigrette Priced at 11.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/salads_greek_salad.mp3",
+          "status": "success"
+        },
+        {
+          "id": "sal003",
+          "name": "Asian Chicken Salad",
+          "speech_text": "Asian Chicken Salad. Grilled chicken breast over mixed greens with mandarin oranges, crispy wontons, and sesame ginger dressing Priced at 13.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/salads_asian_chicken_salad.mp3",
+          "status": "success"
+        }
+      ],
+      "items_processed": 3,
+      "items_failed": 0
+    },
+    {
+      "name": "Main Courses",
+      "intro": {
+        "text": "Alright, here's a welcoming one-sentence introduction for the Main Courses section of your menu, designed to sound great with text-to-speech: \"Now, let's move on to the heart of the meal: our Main Courses, where culinary artistry meets satisfying flavor. \"",
+        "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/00_main_courses_intro.mp3"
+      },
+      "items": [
+        {
+          "id": "main001",
+          "name": "Grilled Ribeye Steak",
+          "speech_text": "Grilled Ribeye Steak. 12 oz premium ribeye, perfectly seasoned and grilled to your preference, served with garlic mashed potatoes and seasonal vegetables Priced at 32.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/main_courses_grilled_ribeye_steak.mp3",
+          "status": "success"
+        },
+        {
+          "id": "main002",
+          "name": "Pan-Seared Salmon",
+          "speech_text": "Pan-Seared Salmon. Fresh Atlantic salmon fillet with lemon butter sauce, served over herb rice pilaf with grilled asparagus Priced at 24.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/main_courses_pan-seared_salmon.mp3",
+          "status": "success"
+        },
+        {
+          "id": "main003",
+          "name": "Chicken Marsala",
+          "speech_text": "Chicken Marsala. Tender chicken breast sautéed with mushrooms in a rich Marsala wine sauce, served with pasta and vegetables Priced at 21.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/main_courses_chicken_marsala.mp3",
+          "status": "success"
+        },
+        {
+          "id": "main004",
+          "name": "Vegetable Risotto",
+          "speech_text": "Vegetable Risotto. Creamy Arborio rice slow-cooked with seasonal vegetables, parmesan cheese, and fresh herbs Priced at 18.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/main_courses_vegetable_risotto.mp3",
+          "status": "success"
+        },
+        {
+          "id": "main005",
+          "name": "BBQ Baby Back Ribs",
+          "speech_text": "BBQ Baby Back Ribs. Full rack of tender pork ribs slow-cooked and glazed with our house BBQ sauce, served with coleslaw and fries Priced at 26.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/main_courses_bbq_baby_back_ribs.mp3",
+          "status": "success"
+        },
+        {
+          "id": "main006",
+          "name": "Shrimp Scampi Pasta",
+          "speech_text": "Shrimp Scampi Pasta. Jumbo shrimp sautéed in garlic butter and white wine, tossed with linguine and fresh parsley Priced at 22.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/main_courses_shrimp_scampi_pasta.mp3",
+          "status": "success"
+        }
+      ],
+      "items_processed": 6,
+      "items_failed": 0
+    },
+    {
+      "name": "Burgers & Sandwiches",
+      "intro": {
+        "text": "Sink your teeth into our Burgers and Sandwiches, where juicy patties and flavorful fillings meet fresh-baked bread for a truly satisfying experience.",
+        "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/00_burgers_and_sandwiches_intro.mp3"
+      },
+      "items": [
+        {
+          "id": "burg001",
+          "name": "Classic Cheeseburger",
+          "speech_text": "Classic Cheeseburger. Half-pound Angus beef patty with cheddar cheese, lettuce, tomato, onion, and pickles on a brioche bun Priced at 15.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/burgers_and_sandwiches_classic_cheeseburger.mp3",
+          "status": "success"
+        },
+        {
+          "id": "burg002",
+          "name": "Mushroom Swiss Burger",
+          "speech_text": "Mushroom Swiss Burger. Angus beef patty topped with sautéed mushrooms, Swiss cheese, and garlic aioli on a toasted bun Priced at 16.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/burgers_and_sandwiches_mushroom_swiss_burger.mp3",
+          "status": "success"
+        },
+        {
+          "id": "sand001",
+          "name": "Grilled Chicken Club",
+          "speech_text": "Grilled Chicken Club. Grilled chicken breast with bacon, lettuce, tomato, avocado, and mayo on toasted sourdough Priced at 14.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/burgers_and_sandwiches_grilled_chicken_club.mp3",
+          "status": "success"
+        },
+        {
+          "id": "sand002",
+          "name": "Crispy Fish Sandwich",
+          "speech_text": "Crispy Fish Sandwich. Beer-battered cod fillet with coleslaw, tartar sauce, and pickles on a soft roll Priced at 13.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/burgers_and_sandwiches_crispy_fish_sandwich.mp3",
+          "status": "success"
+        }
+      ],
+      "items_processed": 4,
+      "items_failed": 0
+    },
+    {
+      "name": "Desserts",
+      "intro": {
+        "text": "Alright, here are a few options for a welcoming, one-sentence introduction to your dessert menu, designed to sound delicious and inviting in audio: **Option 1 (Classic and Sweet):** > \"Finally, treat yourself to something truly special with our delectable selection of desserts. \" **Option 2 (Playful and Tempting):** > \"Go ahead, you deserve it – explore our tempting dessert creations and find your sweet escape. \" **Option 3 (Sensory and Suggestive):** > \"Indulge your senses with our irresistible desserts, crafted to be the perfect sweet ending. \" **Option 4 (Simple and Direct):** > \"Satisfy your sweet tooth with our delightful array of homemade desserts. \"",
+        "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/00_desserts_intro.mp3"
+      },
+      "items": [
+        {
+          "id": "dess001",
+          "name": "New York Cheesecake",
+          "speech_text": "New York Cheesecake. Rich and creamy classic cheesecake with graham cracker crust, topped with fresh berry compote Priced at 8.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/desserts_new_york_cheesecake.mp3",
+          "status": "success"
+        },
+        {
+          "id": "dess002",
+          "name": "Chocolate Lava Cake",
+          "speech_text": "Chocolate Lava Cake. Warm chocolate cake with a molten center, served with vanilla ice cream and raspberry sauce Priced at 9.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/desserts_chocolate_lava_cake.mp3",
+          "status": "success"
+        },
+        {
+          "id": "dess003",
+          "name": "Tiramisu",
+          "speech_text": "Tiramisu. Classic Italian dessert with espresso-soaked ladyfingers, mascarpone cream, and cocoa powder Priced at 8.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/desserts_tiramisu.mp3",
+          "status": "success"
+        },
+        {
+          "id": "dess004",
+          "name": "Apple Pie",
+          "speech_text": "Apple Pie. Homemade apple pie with cinnamon and a flaky crust, served warm with vanilla ice cream Priced at 7.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/desserts_apple_pie.mp3",
+          "status": "success"
+        }
+      ],
+      "items_processed": 4,
+      "items_failed": 0
+    },
+    {
+      "name": "Beverages",
+      "intro": {
+        "text": "Quench your thirst and elevate your dining experience with our selection of refreshing beverages, crafted to perfectly complement your meal.",
+        "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/00_beverages_intro.mp3"
+      },
+      "items": [
+        {
+          "id": "bev001",
+          "name": "Soft Drinks",
+          "speech_text": "Soft Drinks. Coca-Cola, Diet Coke, Sprite, Dr Pepper, Iced Tea, Lemonade Priced at 3.49 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/beverages_soft_drinks.mp3",
+          "status": "success"
+        },
+        {
+          "id": "bev002",
+          "name": "Fresh Squeezed Juice",
+          "speech_text": "Fresh Squeezed Juice. Orange, Grapefruit, or Apple juice Priced at 4.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/beverages_fresh_squeezed_juice.mp3",
+          "status": "success"
+        },
+        {
+          "id": "bev003",
+          "name": "Coffee or Tea",
+          "speech_text": "Coffee or Tea. Freshly brewed coffee or selection of premium teas Priced at 2.99 dollars.",
+          "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/beverages_coffee_or_tea.mp3",
+          "status": "success"
+        }
+      ],
+      "items_processed": 3,
+      "items_failed": 0
+    }
+  ],
+  "total_items_processed": 24,
+  "total_items_failed": 0,
+  "audio_files_generated": [
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/00_menu_intro.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/00_appetizers_intro.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/appetizers_crispy_calamari.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/appetizers_buffalo_chicken_wings.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/appetizers_spinach_and_artichoke_dip.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/appetizers_bruschetta_trio.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/00_salads_intro.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/salads_caesar_salad.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/salads_greek_salad.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/salads_asian_chicken_salad.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/00_main_courses_intro.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/main_courses_grilled_ribeye_steak.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/main_courses_pan-seared_salmon.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/main_courses_chicken_marsala.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/main_courses_vegetable_risotto.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/main_courses_bbq_baby_back_ribs.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/main_courses_shrimp_scampi_pasta.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/00_burgers_and_sandwiches_intro.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/burgers_and_sandwiches_classic_cheeseburger.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/burgers_and_sandwiches_mushroom_swiss_burger.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/burgers_and_sandwiches_grilled_chicken_club.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/burgers_and_sandwiches_crispy_fish_sandwich.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/00_desserts_intro.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/desserts_new_york_cheesecake.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/desserts_chocolate_lava_cake.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/desserts_tiramisu.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/desserts_apple_pie.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/00_beverages_intro.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/beverages_soft_drinks.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/beverages_fresh_squeezed_juice.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/menu/beverages_coffee_or_tea.mp3"
+  ],
+  "error": "'AudioGenerator' object has no attribute 'generate_menu_outro_audio'",
+  "end_time": "2025-12-12T09:43:11.905409",
+  "duration_seconds": 120.256451,
+  "success_rate": 100.0
+}

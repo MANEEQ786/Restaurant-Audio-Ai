@@ -1,0 +1,131 @@
+{
+  "restaurant_name": "The Golden Spoon Restaurant",
+  "last_updated": "2025-12-11",
+  "announcements": [
+    {
+      "id": "ann001",
+      "type": "special",
+      "title": "Happy Hour Special",
+      "text": "Join us for Happy Hour Monday through Friday from 4 PM to 7 PM. Enjoy half-price appetizers and $2 off all draft beers and house wines. It's the perfect way to unwind after work!",
+      "active": true,
+      "schedule": {
+        "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "time": "4:00 PM - 7:00 PM"
+      }
+    },
+    {
+      "id": "ann002",
+      "type": "promotion",
+      "title": "Weekend Brunch",
+      "text": "Start your weekend right with our all-you-can-eat brunch buffet, available Saturday and Sunday from 10 AM to 2 PM. Features unlimited breakfast favorites, fresh pastries, and complimentary mimosas for just $24.99 per person.",
+      "active": true,
+      "schedule": {
+        "days": ["Saturday", "Sunday"],
+        "time": "10:00 AM - 2:00 PM"
+      },
+      "price": "24.99"
+    },
+    {
+      "id": "ann003",
+      "type": "event",
+      "title": "Live Music Nights",
+      "text": "Experience live acoustic music every Thursday evening from 7 PM to 10 PM. Enjoy dinner while local artists perform. No cover charge, reservations recommended for guaranteed seating.",
+      "active": true,
+      "schedule": {
+        "days": ["Thursday"],
+        "time": "7:00 PM - 10:00 PM"
+      }
+    },
+    {
+      "id": "ann004",
+      "type": "special",
+      "title": "Tuesday Steak Night",
+      "text": "Every Tuesday is Steak Night at The Golden Spoon! Get our premium 12-ounce ribeye with two sides and a house salad for only $26.99. That's a savings of six dollars off our regular price.",
+      "active": true,
+      "schedule": {
+        "days": ["Tuesday"],
+        "time": "All Day"
+      },
+      "price": "26.99"
+    },
+    {
+      "id": "ann005",
+      "type": "promotion",
+      "title": "Kids Eat Free",
+      "text": "Families, take note! Kids eat free on Sundays with the purchase of any adult entree. One free kids meal per adult entree ordered. Available all day Sunday for children 12 and under.",
+      "active": true,
+      "schedule": {
+        "days": ["Sunday"],
+        "time": "All Day"
+      }
+    },
+    {
+      "id": "ann006",
+      "type": "event",
+      "title": "Wine Tasting Dinner",
+      "text": "Join us for an exclusive wine tasting dinner on the last Friday of each month. Experience a four-course meal expertly paired with premium wines. Limited seating, reservations required. Call us to book your spot.",
+      "active": true,
+      "schedule": {
+        "frequency": "Last Friday of each month",
+        "time": "6:30 PM - 9:00 PM"
+      },
+      "price": "79.99"
+    },
+    {
+      "id": "ann007",
+      "type": "seasonal",
+      "title": "Holiday Party Bookings",
+      "text": "Book your holiday party with us! We offer private dining rooms for groups of 20 to 50 guests. Customizable menus available. Contact our events coordinator to plan your perfect celebration.",
+      "active": true,
+      "season": "Winter 2025"
+    },
+    {
+      "id": "ann008",
+      "type": "general",
+      "title": "Gift Cards Available",
+      "text": "The Golden Spoon gift cards make the perfect present for any occasion. Available in any denomination, they never expire and can be used for dining or takeout. Purchase at the restaurant or order online.",
+      "active": true
+    },
+    {
+      "id": "ann009",
+      "type": "promotion",
+      "title": "Loyalty Rewards Program",
+      "text": "Sign up for our loyalty rewards program and earn points with every visit. Enjoy exclusive discounts, birthday rewards, and early access to special events. Ask your server for details or sign up online today.",
+      "active": true
+    },
+    {
+      "id": "ann010",
+      "type": "special",
+      "title": "Chef's Daily Special",
+      "text": "Don't miss our Chef's Daily Special! Each day our culinary team creates a unique dish featuring fresh, seasonal ingredients. Ask your server about today's special creation.",
+      "active": true,
+      "schedule": {
+        "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "time": "While supplies last"
+      }
+    },
+    {
+      "id": "ann011",
+      "type": "service",
+      "title": "Online Ordering & Delivery",
+      "text": "Can't dine in? No problem! Order online for convenient pickup or delivery. Browse our full menu, customize your order, and enjoy restaurant-quality food at home. Visit our website or download our mobile app.",
+      "active": true
+    },
+    {
+      "id": "ann012",
+      "type": "general",
+      "title": "Private Event Catering",
+      "text": "Let The Golden Spoon cater your next event! From corporate lunches to wedding receptions, we provide delicious food and professional service. Contact us for a custom quote and menu consultation.",
+      "active": true
+    }
+  ],
+  "emergency_announcements": [
+    {
+      "id": "emerg001",
+      "type": "hours",
+      "text": "Please note: We will be closed on December 25th for Christmas. We will reopen with regular hours on December 26th. Happy Holidays from The Golden Spoon!",
+      "active": false,
+      "date": "2025-12-25"
+    }
+  ]
+}

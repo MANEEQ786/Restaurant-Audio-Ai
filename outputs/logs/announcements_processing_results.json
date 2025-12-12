@@ -1,0 +1,121 @@
+{
+  "start_time": "2025-12-12T09:43:11.912568",
+  "total_announcements": 12,
+  "processed": 12,
+  "failed": 0,
+  "announcements": [
+    {
+      "id": "ann001",
+      "title": "Happy Hour Special",
+      "type": "special",
+      "speech_text": "Hey there, foodies! Kick off your evening with our Happy Hour, Monday to Friday, 4 to 7 PM! Score half-price appetizers and $2 off all draft beers and house wines. Come on down and let us make your week a little happier!",
+      "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/announcements/ann001.mp3",
+      "status": "success"
+    },
+    {
+      "id": "ann002",
+      "title": "Weekend Brunch",
+      "type": "promotion",
+      "speech_text": "Okay, here's an enthusiastic audio announcement script, designed to make your listeners crave that brunch: **(Sound of sizzling bacon and a mimosa being poured)** \"Hey brunch lovers! Kick off your weekend with our amazing all-you-can-eat brunch buffet, Saturdays and Sundays from 10 to 2! For just $24. 99, enjoy unlimited breakfast favorites, pastries, and complimentary mimosas! Book your table now – this brunch won't last!\"",
+      "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/announcements/ann002.mp3",
+      "status": "success"
+    },
+    {
+      "id": "ann003",
+      "title": "Live Music Nights",
+      "type": "event",
+      "speech_text": "Okay, here's an audio script draft for the restaurant's live music night: **Option 1 (Short and Sweet):** \"Hey there, music lovers! Get ready to unwind. Every Thursday evening, from 7 to 10, we're hosting live acoustic music right here. Imagine delicious food, a relaxed vibe, and amazing local artists filling the air. No cover charge, so come on down! Want to snag the best seat? Reservations are recommended. See you Thursday!\" **Option 2 (A Little More Detail):** \"Looking for the perfect Thursday night escape? We've got you covered. Picture this: It's Thursday evening, the clock strikes 7, and the warm sounds of live acoustic music begin to fill the air. Enjoy your favorite dishes while talented local artists perform just for you until 10 PM. There's no cover charge, and everyone's welcome! To guarantee your spot, especially for larger groups, we recommend making a reservation. We can't wait to see you!\" **Option 3 (Emphasis on Food):** \"Craving some great food and even better music? Join us every Thursday from 7 to 10 PM for live acoustic performances. Savor your dinner while listening to the sounds of local artists. No cover charge, just good vibes. Guarantee your table by making a reservation—your taste buds and ears will thank you!\"",
+      "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/announcements/ann003.mp3",
+      "status": "success"
+    },
+    {
+      "id": "ann004",
+      "title": "Tuesday Steak Night",
+      "type": "special",
+      "speech_text": "**(Sound of sizzling steak)** Hey, flavor fans! Every Tuesday, The Golden Spoon is firing up our premium 12-ounce ribeye for Steak Night! Enjoy this juicy masterpiece with two sides and a crisp house salad for just $26. 99—that's six dollars off! Don't miss out; reserve your table now and taste Tuesday done right!",
+      "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/announcements/ann004.mp3",
+      "status": "success"
+    },
+    {
+      "id": "ann005",
+      "title": "Kids Eat Free",
+      "type": "promotion",
+      "speech_text": "Hey families, get ready for some Sunday fun! This Sunday, kids eat absolutely FREE with the purchase of any adult entree. Bring the whole crew and head down to [Restaurant Name] this Sunday!",
+      "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/announcements/ann005.mp3",
+      "status": "success"
+    },
+    {
+      "id": "ann006",
+      "title": "Wine Tasting Dinner",
+      "type": "event",
+      "speech_text": "Okay, here's an audio script for a wine tasting dinner announcement, designed to sound inviting and natural: **Option 1 (Short and Sweet):** **(Sound of gentle clinking glasses in the background)** \"Hey there, wine lovers! Imagine this: the last Friday of the month, a delicious four-course dinner, and *perfectly* paired wines. Sounds good, right? We're hosting an exclusive wine tasting dinner, and you're invited. Seats are limited, so give us a call to reserve your spot. We can't wait to raise a glass with you!\" **Option 2 (A little more detail):** **(Sound of someone taking a satisfied sip of wine)** \"Looking for the perfect Friday night? Join us on the last Friday of each month for a truly special experience. We're hosting a four-course wine tasting dinner, where each dish is expertly matched with a premium wine. Think rich flavors, delightful aromas, and great company. Reservations are a must, as seating is limited. Call us today to book your place. Cheers!\" **Option 3 (Emphasizing Exclusivity):** **(Sound of soft, upscale restaurant ambiance)** \"Psst. . . want in on a secret? We're hosting an exclusive wine tasting dinner on the last Friday of every month. Picture this: four courses of culinary heaven, each paired with a carefully selected wine to tantalize your taste buds. This is an intimate event with limited seating, so reservations are essential. Call us now to secure your place at the table. We promise, it's an evening you won't forget. \" **Key improvements in these scripts:** * **Sensory Language:** Uses words like \"clinking glasses, \" \"rich flavors, \" \"delightful aromas, \" and \"tantalize your taste buds\" to create a vivid experience for the listener. * **Conversational Tone:** Uses phrases like \"Hey there, \" \"Sounds good, right?\" and \"We can't wait\" to make the announcement feel personal and inviting. * **Clear Call to Action:** Clearly states that reservations are required and encourages listeners to call. * **Intrigue:** Uses phrases like \"Want in on a secret?\" to pique the listener's interest. * **Pacing:** Sentences are kept relatively short and easy to follow for audio delivery. * **Sound Effects:** Suggests appropriate background sounds to enhance the atmosphere. **Important Notes for Implementation:** * **Voice Actor:** Choose a voice actor with a warm, friendly, and slightly sophisticated tone. * **Background Music:** Keep the background music subtle and avoid anything too distracting. * **Testing:** Always test the audio script with text-to-speech software to ensure it sounds natural and engaging. * **Adaptation:** Feel free to adapt these scripts to fit your specific restaurant's brand and style.",
+      "audio_path": null,
+      "status": "success"
+    },
+    {
+      "id": "ann007",
+      "title": "Holiday Party Bookings",
+      "type": "seasonal",
+      "speech_text": "Okay, here are a few options for a seasonal audio announcement, focusing on sounding natural and appetizing: **Option 1 (Focus on ease):** > \"The holidays are just around the corner! Make planning easy and book your holiday party with us. We have private dining rooms for groups of twenty to fifty, and customizable menus to make your celebration perfect. Contact our event coordinator today!\" **Option 2 (Focus on a warm atmosphere):** > \"Dreaming of a cozy holiday gathering? Host your party here! We offer private dining spaces for twenty to fifty guests, with menus tailored just for you. Let our event coordinator help you create a memorable celebration. \" **Option 3 (Focus on exclusivity):** > \"Looking for the perfect spot to celebrate the holidays? We're now booking private holiday parties! Our elegant dining rooms can accommodate groups from twenty to fifty, with custom menus to impress your guests. Call our event coordinator to reserve your date!\"",
+      "audio_path": null,
+      "status": "success"
+    },
+    {
+      "id": "ann008",
+      "title": "Gift Cards Available",
+      "type": "general",
+      "speech_text": "Okay, here's a script designed for a natural-sounding audio announcement in a restaurant: **Option 1 (Focus on ease):** \"Looking for the perfect gift? Golden Spoon gift cards are always a delicious choice! Grab one in any amount, good for dine-in or takeout, and available right here or online. \" **Option 2 (Focus on flexibility):** \"Got a birthday coming up? Golden Spoon gift cards fit every occasion! Use them for a cozy dinner or a convenient takeout order. Get yours here or online – they never expire!\" **Option 3 (Emphasis on the joy of dining):** \"Share the Golden Spoon experience with a gift card! Treat your friends and family to amazing meals. Pick one up here at the restaurant or order online today!\"",
+      "audio_path": null,
+      "status": "success"
+    },
+    {
+      "id": "ann009",
+      "title": "Loyalty Rewards Program",
+      "type": "promotion",
+      "speech_text": "Hey there, foodies! Want in on exclusive perks, delicious discounts, and birthday treats? Sign up for our loyalty rewards program today and start earning points with every single visit! Ask your server or visit our website to join the fun.",
+      "audio_path": null,
+      "status": "success"
+    },
+    {
+      "id": "ann010",
+      "title": "Chef's Daily Special",
+      "type": "special",
+      "speech_text": "**(Sound of upbeat, jazzy background music fades in and then slightly under)** Craving something extraordinary? Our Chef's Daily Special is here to tantalize your taste buds with a brand new, seasonal creation every single day. Ask your server about today's masterpiece – you won't want to miss it! **(Music fades slightly up and then out)**",
+      "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/announcements/ann010.mp3",
+      "status": "success"
+    },
+    {
+      "id": "ann011",
+      "title": "Online Ordering & Delivery",
+      "type": "service",
+      "speech_text": "Okay, here are a few options for your audio announcement, focusing on sounding natural and appetizing: **Option 1 (Focus on ease):** \"Craving [Restaurant Name] but short on time? Order online for easy pickup or delivery! Get all your favorites, customized just how you like them, from our website or mobile app. \" **Option 2 (Emphasis on quality):** \"Can't make it in? No worries! Enjoy [Restaurant Name]'s deliciousness at home. Order online for pickup or delivery and get the same restaurant-quality food you love. Find us on the web or download our app!\" **Option 3 (A bit more descriptive):** \"Busy night? Let us bring the flavor to you! Order online for quick pickup or delivery and savor our full menu from the comfort of your couch. Visit our website or download the [Restaurant Name] app today. \" **Key improvements and rationale:** * **Conversational Openings:** Phrases like \"Craving. . . \", \"Can't make it in?\", and \"Busy night?\" immediately grab attention and sound less like a robotic announcement. * **Restaurant Name Integration:** Adding the restaurant name personalizes the announcement and reinforces branding. * **Sensory Language:** Using words like \"deliciousness\" and \"savor\" appeals to the listener's appetite. * **Benefit-Oriented:** Focus on the *benefits* to the customer (easy, convenient, same great quality). * **Call to Action:** Clear instructions on how to order (website or app). * **Brevity:** Each option is short and to the point, ideal for audio. * **Pacing:** The sentence structure is designed for a natural, easy-to-understand pace when read aloud. I've avoided long, complex sentences.",
+      "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/announcements/ann011.mp3",
+      "status": "success"
+    },
+    {
+      "id": "ann012",
+      "title": "Private Event Catering",
+      "type": "general",
+      "speech_text": "Okay, here are a few options for your audio announcement, focusing on sounding natural and appetizing: **Option 1 (Emphasis on ease):** > Planning an event? Let The Golden Spoon take care of the food! We cater everything from office lunches to wedding parties. Get in touch today for a custom quote and let's create a menu that wows your guests. **Option 2 (Emphasis on quality):** > Make your next event unforgettable with catering from The Golden Spoon! Imagine your guests savoring our delicious dishes and enjoying seamless service. Contact us now for a personalized menu consultation. **Option 3 (Short and Sweet):** > Got an event coming up? The Golden Spoon caters! Delicious food, professional service, and custom menus. Call us today for a quote!",
+      "audio_path": "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/announcements/ann012.mp3",
+      "status": "success"
+    }
+  ],
+  "audio_files_generated": [
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/announcements/ann001.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/announcements/ann002.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/announcements/ann003.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/announcements/ann004.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/announcements/ann005.mp3",
+    null,
+    null,
+    null,
+    null,
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/announcements/ann010.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/announcements/ann011.mp3",
+    "/home/aneeq/Aneeq_Workspace/Task/restaurant-audio-ai/outputs/audio/announcements/ann012.mp3"
+  ],
+  "end_time": "2025-12-12T09:47:15.769896",
+  "duration_seconds": 243.857328,
+  "success_rate": 100.0
+}

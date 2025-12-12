@@ -1,0 +1,233 @@
+{
+  "restaurant_name": "The Golden Spoon Restaurant",
+  "restaurant_type": "Fine Casual Dining",
+  "last_updated": "2025-12-11",
+  "categories": [
+    {
+      "name": "Appetizers",
+      "description": "Start your meal with these delicious options",
+      "items": [
+        {
+          "id": "app001",
+          "name": "Crispy Calamari",
+          "description": "Tender squid rings lightly breaded and fried to golden perfection, served with zesty marinara sauce and lemon wedges",
+          "price": "12.99",
+          "dietary_info": ["pescatarian"],
+          "spice_level": "mild"
+        },
+        {
+          "id": "app002",
+          "name": "Buffalo Chicken Wings",
+          "description": "Ten jumbo wings tossed in our signature buffalo sauce, served with celery sticks and blue cheese dressing",
+          "price": "14.99",
+          "dietary_info": [],
+          "spice_level": "medium"
+        },
+        {
+          "id": "app003",
+          "name": "Spinach and Artichoke Dip",
+          "description": "Creamy blend of spinach, artichoke hearts, and melted cheese, served hot with crispy tortilla chips",
+          "price": "10.99",
+          "dietary_info": ["vegetarian"],
+          "spice_level": "mild"
+        },
+        {
+          "id": "app004",
+          "name": "Bruschetta Trio",
+          "description": "Three varieties of toasted Italian bread topped with fresh tomatoes, basil, mozzarella, and olive tapenade",
+          "price": "11.99",
+          "dietary_info": ["vegetarian"],
+          "spice_level": "mild"
+        }
+      ]
+    },
+    {
+      "name": "Salads",
+      "description": "Fresh, crisp salads made daily",
+      "items": [
+        {
+          "id": "sal001",
+          "name": "Caesar Salad",
+          "description": "Crisp romaine lettuce tossed with classic Caesar dressing, parmesan cheese, and house-made croutons",
+          "price": "9.99",
+          "dietary_info": ["vegetarian"],
+          "add_ons": ["grilled chicken +$5", "grilled shrimp +$7"]
+        },
+        {
+          "id": "sal002",
+          "name": "Greek Salad",
+          "description": "Fresh mixed greens, cucumbers, tomatoes, red onions, Kalamata olives, and feta cheese with Greek vinaigrette",
+          "price": "11.99",
+          "dietary_info": ["vegetarian", "gluten-free"],
+          "spice_level": "mild"
+        },
+        {
+          "id": "sal003",
+          "name": "Asian Chicken Salad",
+          "description": "Grilled chicken breast over mixed greens with mandarin oranges, crispy wontons, and sesame ginger dressing",
+          "price": "13.99",
+          "dietary_info": [],
+          "spice_level": "mild"
+        }
+      ]
+    },
+    {
+      "name": "Main Courses",
+      "description": "Our signature entrees",
+      "items": [
+        {
+          "id": "main001",
+          "name": "Grilled Ribeye Steak",
+          "description": "12 oz premium ribeye, perfectly seasoned and grilled to your preference, served with garlic mashed potatoes and seasonal vegetables",
+          "price": "32.99",
+          "dietary_info": ["gluten-free"],
+          "cooking_preference": true
+        },
+        {
+          "id": "main002",
+          "name": "Pan-Seared Salmon",
+          "description": "Fresh Atlantic salmon fillet with lemon butter sauce, served over herb rice pilaf with grilled asparagus",
+          "price": "24.99",
+          "dietary_info": ["pescatarian", "gluten-free"],
+          "spice_level": "mild"
+        },
+        {
+          "id": "main003",
+          "name": "Chicken Marsala",
+          "description": "Tender chicken breast sautéed with mushrooms in a rich Marsala wine sauce, served with pasta and vegetables",
+          "price": "21.99",
+          "dietary_info": [],
+          "spice_level": "mild"
+        },
+        {
+          "id": "main004",
+          "name": "Vegetable Risotto",
+          "description": "Creamy Arborio rice slow-cooked with seasonal vegetables, parmesan cheese, and fresh herbs",
+          "price": "18.99",
+          "dietary_info": ["vegetarian", "gluten-free"],
+          "spice_level": "mild"
+        },
+        {
+          "id": "main005",
+          "name": "BBQ Baby Back Ribs",
+          "description": "Full rack of tender pork ribs slow-cooked and glazed with our house BBQ sauce, served with coleslaw and fries",
+          "price": "26.99",
+          "dietary_info": [],
+          "spice_level": "mild"
+        },
+        {
+          "id": "main006",
+          "name": "Shrimp Scampi Pasta",
+          "description": "Jumbo shrimp sautéed in garlic butter and white wine, tossed with linguine and fresh parsley",
+          "price": "22.99",
+          "dietary_info": ["pescatarian"],
+          "spice_level": "mild"
+        }
+      ]
+    },
+    {
+      "name": "Burgers & Sandwiches",
+      "description": "Served with your choice of fries or salad",
+      "items": [
+        {
+          "id": "burg001",
+          "name": "Classic Cheeseburger",
+          "description": "Half-pound Angus beef patty with cheddar cheese, lettuce, tomato, onion, and pickles on a brioche bun",
+          "price": "15.99",
+          "dietary_info": [],
+          "add_ons": ["bacon +$2", "avocado +$2", "extra patty +$5"]
+        },
+        {
+          "id": "burg002",
+          "name": "Mushroom Swiss Burger",
+          "description": "Angus beef patty topped with sautéed mushrooms, Swiss cheese, and garlic aioli on a toasted bun",
+          "price": "16.99",
+          "dietary_info": []
+        },
+        {
+          "id": "sand001",
+          "name": "Grilled Chicken Club",
+          "description": "Grilled chicken breast with bacon, lettuce, tomato, avocado, and mayo on toasted sourdough",
+          "price": "14.99",
+          "dietary_info": []
+        },
+        {
+          "id": "sand002",
+          "name": "Crispy Fish Sandwich",
+          "description": "Beer-battered cod fillet with coleslaw, tartar sauce, and pickles on a soft roll",
+          "price": "13.99",
+          "dietary_info": ["pescatarian"]
+        }
+      ]
+    },
+    {
+      "name": "Desserts",
+      "description": "Sweet endings to your meal",
+      "items": [
+        {
+          "id": "dess001",
+          "name": "New York Cheesecake",
+          "description": "Rich and creamy classic cheesecake with graham cracker crust, topped with fresh berry compote",
+          "price": "8.99",
+          "dietary_info": ["vegetarian"]
+        },
+        {
+          "id": "dess002",
+          "name": "Chocolate Lava Cake",
+          "description": "Warm chocolate cake with a molten center, served with vanilla ice cream and raspberry sauce",
+          "price": "9.99",
+          "dietary_info": ["vegetarian"]
+        },
+        {
+          "id": "dess003",
+          "name": "Tiramisu",
+          "description": "Classic Italian dessert with espresso-soaked ladyfingers, mascarpone cream, and cocoa powder",
+          "price": "8.99",
+          "dietary_info": ["vegetarian"]
+        },
+        {
+          "id": "dess004",
+          "name": "Apple Pie",
+          "description": "Homemade apple pie with cinnamon and a flaky crust, served warm with vanilla ice cream",
+          "price": "7.99",
+          "dietary_info": ["vegetarian"]
+        }
+      ]
+    },
+    {
+      "name": "Beverages",
+      "description": "Refresh yourself",
+      "items": [
+        {
+          "id": "bev001",
+          "name": "Soft Drinks",
+          "description": "Coca-Cola, Diet Coke, Sprite, Dr Pepper, Iced Tea, Lemonade",
+          "price": "3.49",
+          "refills": true
+        },
+        {
+          "id": "bev002",
+          "name": "Fresh Squeezed Juice",
+          "description": "Orange, Grapefruit, or Apple juice",
+          "price": "4.99"
+        },
+        {
+          "id": "bev003",
+          "name": "Coffee or Tea",
+          "description": "Freshly brewed coffee or selection of premium teas",
+          "price": "2.99",
+          "refills": true
+        }
+      ]
+    }
+  ],
+  "notes": {
+    "dietary_symbols": {
+      "vegetarian": "Suitable for vegetarians",
+      "vegan": "Suitable for vegans",
+      "gluten-free": "Gluten-free options available",
+      "pescatarian": "Contains fish or seafood"
+    },
+    "general_info": "All menu items can be customized to accommodate dietary restrictions. Please inform your server of any allergies."
+  }
+}
